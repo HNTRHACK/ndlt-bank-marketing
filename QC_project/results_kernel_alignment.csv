@@ -1,0 +1,5 @@
+kernel,centered_KTA,MMD2
+Quantum ZZ (untrained),0.0394,0.0224
+Quantum ZZ (QKA-trained),0.0444,0.024
+Classical RBF,0.0367,0.0704
+Classical linear,0.0368,0.1155

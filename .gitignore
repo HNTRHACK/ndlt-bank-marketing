@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+bank-full.csv
+*.zip
+.DS_Store
