@@ -1,4 +1,0 @@
-partition,leaves,label_alignment,quantum_alignment,rbf_alignment
-CART (greedy) d=3,7,0.2503,0.072,0.0661
-NDLT d=3 (w2=0.9),7,0.0198,0.1557,0.3464
-GBDT tree #1,7,0.0255,0.0884,0.0896
